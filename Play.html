@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title></title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/96/three.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/dat-gui/0.7.2/dat.gui.min.js"></script>
+	<script src='js/pose_util.js'></script>
+	<script src='js/pose.js'></script>
+	<script src='js/libs/stats.min.js'></script>
+	<script src="js/loaders/GLTFLoader.js"></script>
+	<script src="js/loaders/VRMLoader.js"></script>
+	<script src="https://unpkg.com/@tensorflow/tfjs"></script>
+	<script src="https://unpkg.com/@tensorflow-models/posenet"></script>
+	<script type="module" src="js/main.js" defer></script>
+</head>
+<body style="margin:0px; overflow:hidden;">
+	<div id="loading" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+		<img src="./assets/loading.gif">
+	</div>
+	<video id="video" playsinline style="display: none;"></video>
+	<div style="float: left"><canvas id="output" /></div>
+	<div style="float: left"><img src="" id="eximg" width="400" height="500" style="position: absolute; left:75%; top:21%">
+	<div style="position: absolute; left:55% top=:85%">
+		<b size="20" id="rcount"></b>
+	</div><b style="position: absolute; left:95% top=:85%" size="20" id="mperc"><br></b>
+	</div>
+
+</body>
+</html>
